@@ -1,0 +1,16 @@
+{
+  "name": "الدكة — شيكا تكتيكا",
+  "short_name": "الدكة",
+  "description": "لعبة إدارة كرة القدم وقرارات المدرب",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06140d",
+  "theme_color": "#06140d",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

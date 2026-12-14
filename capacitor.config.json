@@ -1,0 +1,9 @@
+{
+  "appId": "com.dakka.footballmanager",
+  "appName": "الدكة",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

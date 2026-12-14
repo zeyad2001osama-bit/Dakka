@@ -1,0 +1,9 @@
+app: الدكة — لعبة قرارات المدرب
+version: 0.10.0
+snapshot: 2026-12-13 13:01 Africa/Cairo
+file-generation-published: 87
+site: https://eldakka.surge.sh
+firebase-project: dakka-a7669
+note: السايت فيه شغل أحدث من آخر نشر للملف (الترتيب الحقيقي، البورتريهات، جدول الدوري، الأعلام، ضغط الرئيسية)
+
+Development update: 2026-12-14 — match tactic impact UI, reduced lineup rating variance, PWA shell, Capacitor Android build workflow.
